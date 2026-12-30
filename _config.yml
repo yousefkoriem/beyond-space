@@ -1,0 +1,11 @@
+title: Beyond Space
+exclude:
+  - android
+  - ios
+  - web
+  - lib
+  - test
+  - firebase
+  - assets
+  - pubspec.yaml
+  - analysis_options.yaml

@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Flutter-Cross_Platform-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Firebase-Auth_%26_Backend-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://github.com/yousefkoriem/beyond-space/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
 A cross-platform **Flutter & Firebase** space and exoplanet exploration mobile application built for the **NASA Space Apps Challenge**. It combines interactive educational modules on exoplanet classification and discovery with gamified quizzes and Firebase authentication.
@@ -30,4 +30,4 @@ flutter run
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://github.com/yousefkoriem/beyond-space/blob/main/LICENSE).
